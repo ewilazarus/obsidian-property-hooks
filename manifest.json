@@ -1,0 +1,9 @@
+{
+	"id": "property-hooks",
+	"name": "Property Hooks",
+	"version": "0.1.0",
+	"minAppVersion": "1.14.0",
+	"description": "Run shell commands when a note's property changes, including when a Bases Kanban card moves between columns.",
+	"author": "Gabriel Lima",
+	"isDesktopOnly": true
+}

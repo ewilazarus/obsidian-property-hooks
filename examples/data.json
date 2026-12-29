@@ -1,0 +1,9 @@
+{
+  "timeoutSeconds": 60,
+  "notifyOnStart": true,
+  "rules": [
+    { "id": "start", "enabled": true, "property": "status", "from": "Todo", "to": "In Progress", "command": "./scripts/start-task.sh" },
+    { "id": "done", "enabled": true, "property": "status", "from": "*", "to": "Done", "command": "./scripts/notify.sh" },
+    { "id": "priority", "enabled": true, "property": "priority", "from": "*", "to": "high", "command": "echo \"$FILE_NAME is now high priority\"" }
+  ]
+}
